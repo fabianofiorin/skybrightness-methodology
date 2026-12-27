@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you reference SkyBrightness modeled data or methodology, please cite this technical note."
+title: "SkyBrightness: 3D Radiative Transfer Modeling of European Night-Sky Brightness at 30-Metre Resolution"
+type: software
+authors:
+  - family-names: Fiorin
+    given-names: Fabiano
+    orcid: "https://orcid.org/0009-0001-7214-1641"
+version: "1.0"
+date-released: "2026-12-27"
+url: "https://skybrightness.eu"
+repository-code: "https://github.com/fabianofiorin/skybrightness-methodology"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.25683203"
+keywords:
+  - light pollution
+  - night sky brightness
+  - radiative transfer
+  - VIIRS DNB
+  - Copernicus GLO-30 DEM
+  - terrain shielding
+  - EPSG:3035
